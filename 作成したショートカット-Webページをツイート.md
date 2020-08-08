@@ -15,3 +15,6 @@
 ## アクション
 
 <img src="https://user-images.githubusercontent.com/14162458/89711979-b2857a00-d9c8-11ea-9035-e2038e5e0d2d.jpeg" width="480px" alt="アクション">
+
+「名前を取得」アクションにHTMLのURLを指定すると、タイトル要素が取得できます。
+アクション名からはちょっと分かりにくいですが、使う機会は割とありそうです。
