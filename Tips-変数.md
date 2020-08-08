@@ -1,3 +1,5 @@
+## マジック変数
+
 原則として、アクションの結果は **マジック変数** という変数が自動的に用意されて、そこに格納されます。
 
 <img src="https://user-images.githubusercontent.com/14162458/89701386-75da6400-d971-11ea-9285-06b065f03083.jpeg" width="480px" alt=“サンプル1”>
@@ -19,3 +21,8 @@ if文にも結果があります。
 
 試しに「クイックルック」アクションの入力を `”if文”の結果` から `辞書` に変更したら、
 表示されるJSONから発言が消えてしまうはずです。
+
+## 自作の変数
+
+<img src=“https://user-images.githubusercontent.com/14162458/89702274-8d6a1a80-d97a-11ea-96b3-11981fad267b.jpeg” width=“480px” alt=“サンプル2”>
+
