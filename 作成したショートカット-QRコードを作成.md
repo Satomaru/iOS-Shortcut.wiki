@@ -11,3 +11,5 @@
 * 共有シートタイプ : 特定なし
 
 ## アクション
+
+<img src="https://user-images.githubusercontent.com/14162458/89705923-3a08c400-d99c-11ea-9c37-4fa93ccae149.jpeg" width="480px" alt="アクション">
