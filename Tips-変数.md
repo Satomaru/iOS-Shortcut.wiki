@@ -2,4 +2,4 @@
 
 ![a](https://raw.githubusercontent.com/Satomaru/iOS-Shortcut/master/Tips-%E5%A4%89%E6%95%B01.JPG)
 
-<img src=“https://raw.githubusercontent.com/Satomaru/iOS-Shortcut/master/Tips-%E5%A4%89%E6%95%B01.JPG” alt=“サンプル”>
+https://raw.githubusercontent.com/Satomaru/iOS-Shortcut/master/Tips-%E5%A4%89%E6%95%B01.JPG
