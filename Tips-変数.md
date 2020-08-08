@@ -26,7 +26,7 @@ if文にも結果があります。
 
 マジック変数とは別に、任意の変数を作る事もできます。
 
-<img src="https://user-images.githubusercontent.com/14162458/89702274-8d6a1a80-d97a-11ea-96b3-11981fad267b.jpeg" width="480px" alt=“サンプル1”>
+<img src="https://user-images.githubusercontent.com/14162458/89702274-8d6a1a80-d97a-11ea-96b3-11981fad267b.jpeg" width="480px" alt=“サンプル2”>
 
 上記のサンプルでは、変数を作成する2種類のアクションを使用しています。
 
@@ -37,6 +37,12 @@ if文にも結果があります。
 「変数に追加」アクションも変数を宣言して値を代入しますが、値はリスト化されます。
 同じ名前の変数を宣言した場合は値を上書きせず、前の値の次の項目として追加されます。
 
-<img src=“https://user-images.githubusercontent.com/14162458/89703757-a24daa80-d988-11ea-9f31-bb9fda193d96.jpeg” width=“480px” alt=“サンプル3”>
+自作の変数の場合でも、不変値のことには注意が必要です。
+
+<img src="https://user-images.githubusercontent.com/14162458/89703757-a24daa80-d988-11ea-9f31-bb9fda193d96.jpeg" width="480px" alt="サンプル3">
+
+上記のサンプルでは、表示されるJSONには名前は存在しません。
+名前が存在するのは「辞書の値を設定」アクションのマジック変数のみであって、
+`引数` は「辞書」アクションのマジック変数と同一の値を指しているからです。
 
 
