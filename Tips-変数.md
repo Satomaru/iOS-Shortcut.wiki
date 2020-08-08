@@ -1,5 +1,5 @@
 原則として、アクションの結果は **マジック変数** という変数が用意されて、そこに格納されます。
 
-![a](https://raw.githubusercontent.com/Satomaru/iOS-Shortcut/master/Tips-%E5%A4%89%E6%95%B01.JPG)
+![1](https://user-images.githubusercontent.com/14162458/89701386-75da6400-d971-11ea-9285-06b065f03083.jpeg)
 
-https://raw.githubusercontent.com/Satomaru/iOS-Shortcut/master/Tips-%E5%A4%89%E6%95%B01.JPG
+<img src=“https://user-images.githubusercontent.com/14162458/89701386-75da6400-d971-11ea-9285-06b065f03083.jpeg”>
