@@ -3,14 +3,14 @@
 
 ## 呼び出される側
 
-<img src="https://user-images.githubusercontent.com/14162458/89706923-f5355b00-d9a4-11ea-8528-462b90d3c193.jpeg" width="480px" alt="呼び出される側">
+<img src="https://user-images.githubusercontent.com/14162458/89732787-115ff780-da8c-11ea-84bc-37b70c1cb60f.jpeg" width="480px" alt="呼び出される側">
 
-呼び出される側は、JSONテキストを受け入れること想定して、
-「入力から辞書を取得」アクションで `ショートカットの入力` から辞書を作成します。
+呼び出される側は、JSONのテキストを受け入れること想定します。
+JSONのテキストを受け入れると、ショートカット内部では辞書になります。
 
 ## 呼び出す側
 
-<img src="https://user-images.githubusercontent.com/14162458/89707001-8dcbdb00-d9a5-11ea-8780-f5dde95e6e35.jpeg" width="480px" alt="呼び出す側">
+<img src="https://user-images.githubusercontent.com/14162458/89732810-2b013f00-da8c-11ea-90cf-a67b1d8b2d71.jpeg" width="480px" alt="呼び出す側">
 
 呼び出す側は、引き渡す値を辞書で作成して、「ショートカットを実行」アクションに指定します。
-こうすることで、呼び出される側は値をJSONテキストとして受け入れることができます。
+こうすることで、呼び出される側はJSONのテキストとして受け入れることができます。
