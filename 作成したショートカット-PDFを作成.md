@@ -3,6 +3,8 @@
 [iCloudリンク](https://www.icloud.com/shortcuts/15a512377b734ce3bcd3bce3a8d6a674)
 
 指定されたリッチテキストやHTMLファイルなどからPDFを作成してiCloud Driveに保存します。
+[[Markdownをプレビュー|作成したショートカット-Markdownをプレビュー]]と組み合わせると、
+MarkdownからPDFを作成可能です。
 
 ## アクション
 
