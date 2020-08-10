@@ -4,7 +4,7 @@
 
 指定されたリッチテキストやHTMLファイルなどからPDFを作成してiCloud Driveに保存します。
 [[Markdownをプレビュー|作成したショートカット-Markdownをプレビュー]]と組み合わせると、
-MarkdownからPDFを作成可能です。
+MarkdownからPDFを作成することも可能です。
 
 ## アクション
 
