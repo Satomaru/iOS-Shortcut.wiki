@@ -16,11 +16,6 @@
 
 指定された名前とURLから、さとまるWebページ引用様式「（本文）▼名前 URL」のツイートを作成します。
 
-## 詳細
-
-* 共有シートに表示 : on
-* 共有シートタイプ : テキスト
-
 ## アクション
 
 <img src="https://user-images.githubusercontent.com/14162458/89746917-32116700-daf7-11ea-9bad-b3e6831bf678.jpeg" width="480px" alt="アクション">
