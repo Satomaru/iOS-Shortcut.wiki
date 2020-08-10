@@ -2,7 +2,7 @@
 
 [iCloudリンク](https://www.icloud.com/shortcuts/a58ea439be8d48ad95537eeade6a4c23)
 
-指定された共有ファイルから公開用URLを取得して、Safariで開きます。
+iCloud Driveに保存されたファイルから公開用URLを取得して、Safariで開きます。
 
 このショートカットは何の為に作成したかというと、
 URLを示すQRコードをSafariで表示して長押しすると、そのURLを開くことができる、という機能を利用するためです。
