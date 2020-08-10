@@ -13,9 +13,9 @@ QRコードの作成には [[連絡先からQRコードを作成|作成したシ
 
 <img src="https://user-images.githubusercontent.com/14162458/89786682-4d13c380-db57-11ea-8fbe-e11bda512856.jpeg" width="480px" alt="連絡先からQRコードを作成するショートカットを実行する。">
 
-### 連絡先の項目を選択する。
+### QRコードにする項目を選択する。
 
-<img src="https://user-images.githubusercontent.com/14162458/89786011-39b42880-db56-11ea-9082-0775202b8756.jpeg" width="480px" alt="連絡先の項目を選択する。">
+<img src="https://user-images.githubusercontent.com/14162458/89786011-39b42880-db56-11ea-9082-0775202b8756.jpeg" width="480px" alt="QRコードにする項目を選択する。">
 
 今回はメールアドレスを教えることにします。
 
