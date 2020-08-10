@@ -6,4 +6,4 @@
 
 ## アクション
 
-<img src="" width="480px" alt="アクション">
+<img src="https://user-images.githubusercontent.com/14162458/89754494-1c139e80-db17-11ea-8048-0e978763120e.jpeg" width="480px" alt="アクション">
